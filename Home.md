@@ -12,5 +12,6 @@ Wenn du nicht eingeloggt bist, sieht man oben links an der Startseite ,,Welcome 
 > Menü:
 Das Menü ( rechts oben drei senkrechte Striche), ist identisch wie die Startseite, nur das auf der Startseite die Features und Administration in so boxen eingeteilt sind. Beim Menü hingegen ist es untereinander sortiert im sogenannten Inhaltsverzeichnis. Trotzdem kommt man zu den Features und Administration gleich darauf wie von der Startseite.
 
-
+![](https://github.com/Elektros/User-Feature-Portal/blob/master/Men%C3%BC%20-%20Nicht%20eingeloggt.png)
+![](https://github.com/Elektros/User-Feature-Portal/blob/master/Men%C3%BC%20-%20eingeloggt.png)
 
