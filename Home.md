@@ -5,7 +5,7 @@ Am Anfang der Website erscheint ein Login Botton in englischer Sprache. Da muss 
 
 > Startseite:
 Wenn du nicht eingeloggt bist, sieht man oben links an der Startseite ,,Welcome not registered User" das bedeutet das man nicht registriert ist und du dadurch weniger Auswahl hast. Für dich gäbe es nur drei Features, einmal BMI-Calculator, Books und Reading bible zur Auswahl. Wenn du registriert bist hast du automatisch alle Features und dazu Administration. Bei Administrator User  kannst du nach einem Nutzer suchen, erstellen oder löschen. Bei Administrator Login, kannst du sehen, welche Aktionen im User Feature Portal stattgefunden haben. Oben rechts sieht man noch drei senkrechte Striche die zum Menü führen.
-
+ 
 
 
 > Menü:
