@@ -6,7 +6,7 @@ Am Anfang der Website erscheint ein Login Botton in englischer Sprache. Hier kan
 ![](https://github.com/Elektros/User-Feature-Portal/blob/master/assets/pictures/Login%20Fehlerhaft.png)
 
 # Startseite
-Wenn der Benutzer nicht eingeloggt ist, sieht man oben links an der Startseite ,,Welcome not registered User". Das bedeutet dass der Benutzer nicht registriert ist und dadurch weniger Auswahl hat. Für Ihn gäbe es nur drei Features. Erstellen und Löschen ist nicht möglich, wenn der Benutzer nicht eingeloggt ist. Nach erfolgreicher Registrierung ist der Nutzer berechtigt alle Features zu sehen und sieht ebenfalls die Administrationsoberfläche. Oben links sieht man noch drei waagerechte Striche, die zum Menü führen.
+Wenn der Benutzer nicht eingeloggt ist, sieht man oben links an der Startseite "Welcome not registered User". Das bedeutet dass der Benutzer nicht registriert ist und dadurch weniger Auswahl hat. Für Ihn gäbe es nur drei Features. Erstellen und Löschen ist nicht möglich, wenn der Benutzer nicht eingeloggt ist. Nach erfolgreicher Registrierung ist der Nutzer berechtigt alle Features zu sehen und sieht ebenfalls die Administrationsoberfläche. Oben links sieht man noch drei waagerechte Striche, die zum Menü führen.
  
 ![](https://github.com/Elektros/User-Feature-Portal/blob/master/assets/pictures/Startseite%20-%20eingeloggt.png)
 ![](https://github.com/Elektros/User-Feature-Portal/blob/master/assets/pictures/Startseite%20-%20Nicht%20eingeloggt.png)
