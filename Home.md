@@ -1,5 +1,5 @@
 # Einleitung
-![](pictures/User%20Feature%20Portal%20Überschrift.png)
+![](pictures/User%20Feature%20Portal%20Ueberschrift.png)
 Das User Feature Portal ist ein Lernprojekt, in dem Features zu Lernzwecken entwickelt werden. Sollte das User Feature Portal in Betrieb genommen werden, soll es auf lange Sicht Features enthalten, die im normalen Alltag genutzt werden können.
 
 Das User Feature Portal wurde auf englischer Sprache entwickelt, um die Nutzung auf der ganzen Welt zu ermöglichen, da die englische Sprache auf der ganzen Welt zu verstehen ist.
@@ -20,7 +20,7 @@ Nach erfolgreicher Registrierung ist der Nutzer berechtigt alle Features zu sehe
 
 # Menü
 Im gegensatz zur Startseite sind die Features beim Menü untereinander sortiert. Auf die Menüpunkte kann man sowohl aus der Startseite heraus als auch aus den jeweiligen Unterseiten zugreifen.
-![](pictures/Menü%20-%20eingeloggt.png)
-![](pictures/Menü%20-%20Nicht%20eingeloggt.png)
+![](pictures/Menu%20-%20eingeloggt.png)
+![](pictures/Menu%20-%20Nicht%20eingeloggt.png)
 
 
