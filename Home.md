@@ -19,7 +19,7 @@ Nach erfolgreicher Registrierung ist der Nutzer berechtigt alle Features zu sehe
 ![](pictures/Startseite%20-%20Nicht%20eingeloggt.png)
 
 # Menü
-Im gegensatz zur Startseite sind die Features beim Menü untereinander sortiert. Auf die Menüpunkte kann man sowohl aus der Startseite heraus als auch aus den jeweiligen Unterseiten zugreifen.
+Im Gegensatz zur Startseite sind die Features beim Menü untereinander sortiert. Auf die Menüpunkte kann man sowohl aus der Startseite heraus als auch aus den jeweiligen Unterseiten zugreifen.
 ![](pictures/Menu%20-%20eingeloggt.png)
 ![](pictures/Menu%20-%20Nicht%20eingeloggt.png)
 
