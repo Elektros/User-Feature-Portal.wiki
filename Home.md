@@ -23,5 +23,5 @@ Im Gegensatz zur Startseite sind die Features beim Menü untereinander sortiert.
 
 ![](pictures/Home/Menu%20-%20eingeloggt.png)
 ![](pictures/Home/Menu%20-%20Nicht%20eingeloggt.png)
-
+![](pictures/BMI/Home%20-%20BMI%20umrandet.png)
 
