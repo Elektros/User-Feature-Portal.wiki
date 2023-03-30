@@ -23,20 +23,23 @@ Im Zweitem Feld (Weight) muss man sein Gewicht eingeben. Und im dritten Feld (He
 Für die Auswertung erscheint unten eine Snackbar, die das Ergebnis anzeigt.
 Mann kann den blauen Bereich dann schließen, indem man auf Close drückt.
 
+### User zu jung
+
 Wenn der User zu jung ist, Berechnet der BMI-Calculate die werte nicht und es erscheint im blauen Feld unten, das der User zu jung ist.
 
 ![](pictures/BMI/BMI%20-%20User%20too%20young.png)
 
 Ist das alter volljährig ist, dann rechnet das BMI-Calculator die werte aus und unten im blauem Feld erscheint die Lösung ob das Gewicht normal,zu dünn, oder ob man übergewichtig ist.
 
+### User mit Normalgewicht
 Wenn man normal Gewicht hat, sagt das im blauen Bereich das man normal Gewicht hat.
-
-Wenn man übergewichtig ist, kommt unten so ein blauer Bereich der sagt das man übergewichtig ist.
-
 ![](pictures/BMI/BMI%20-%20User%20mit%20normalgewicht.png)
 
+### User zu dick
+Wenn man übergewichtig ist, kommt unten so ein blauer Bereich der sagt das man übergewichtig ist.
 ![](pictures/BMI/BMI%20-%20User%20zu%20dick.png)
 
+### User zu dünn
 ![](pictures/BMI/BMI%20-%20User%20zu%20duenn.png)
 
 ## Reset
