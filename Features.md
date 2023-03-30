@@ -1,10 +1,10 @@
 # BMI
 Auf der Startseite, wenn der Benutzer eingeloggt ist, findet man bei Features im bestimmten Feld eine BMI-Calculator Funktion. Auf dem dem Feld Steht BMI-Calculator und klein untendrunter steht BMI-Interaction. Was noch auf englischer Sprache steht, ist wo man draufklicken sollte um anhand dem BMI-Calculator sein Gewicht und seine Größe zu berechnen. 
 
+![](pictures/Home/BMI%20-%20umrandet.png)
 
 
 ## Wenn man auf BMI-Calculator klickt, öffnet sich ein Feld worauf seht Birthdate, Wight, Heigth, Reset und Calculate.
-
  Im ersten Feld Wo steht Birthdate sollte man sein Geburtsdatum eingeben. Im Zweitem Feld (Weight) muss man sein Gewicht eingeben. Und im dritten Feld (Height) soll man seine Größe eingeben.
 
  Zum Abschluss drückt man auf Calculate um herauszufinden ob das Gewicht normal für das alter und Größe ist oder ob man übergewichtig ist.
