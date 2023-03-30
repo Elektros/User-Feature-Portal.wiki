@@ -3,10 +3,10 @@ Eines der Feature des User Feature Portals ist der BMI-Rechner.
 ![](pictures/BMI/Home%20-%20BMI%20umrandet.png)
 
 Für die Berechnung des eigenen BM – Indices wird die Eingabe des Geburtsdatum, des eigenen Gewichts und der Höhe benötigt.
+
 ![](pictures/BMI/BMI%20-%20unausgefuellt.png)
 
 ## Eingabe Geburtsdatum
-
 
 ![](pictures/BMI/BMI%20-%20Monat%20und%20Jahr%20auswaehlbar.png)
 ![](pictures/BMI/BMI%20-%20Kalendertag%20auswaehlen.png)
@@ -27,7 +27,7 @@ Wenn der User zu jung ist, berechnet der BMI-Rechner die Werte nicht und es ersc
 
 ![](pictures/BMI/BMI%20-%20User%20too%20young.png)
 
-Wenn festgestellt wird, dass der eingegeben Geburtstag einer volljährigen Person entspricht, dann rechnet der BMI-Rechner die Werte aus. Und unten im blauem Feld erscheint der dazugehörige Body Maß Index.
+Wenn festgestellt wird, dass der eingegebene Geburtstag einer volljährigen Person entspricht, dann rechnet der BMI-Rechner die Werte aus. Unten im blauem Feld erscheint der dazugehörige Body Maß Index.
 
 ### User mit Normalgewicht
 ![](pictures/BMI/BMI%20-%20User%20mit%20normalgewicht.png)
