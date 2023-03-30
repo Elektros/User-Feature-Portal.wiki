@@ -1,14 +1,12 @@
 # BMI
-Auf der Startseite, wenn der Benutzer eingeloggt ist, findet man bei Features im bestimmten Feld eine BMI-Calculator Funktion. Auf dem dem Feld Steht BMI-Calculator und klein untendrunter steht BMI-Interaction. Was noch auf englischer Sprache steht, ist wo man draufklicken sollte um anhand dem BMI-Calculator sein Gewicht und seine Größe zu berechnen. 
-
+Eines der Feature des User Feature Portals ist der BMI-Rechner.
 ![](pictures/BMI/Home%20-%20BMI%20umrandet.png)
 
-Wenn man auf BMI-Calculator klickt, öffnet sich ein Feld worauf seht Birthdate, Wight, Heigth, Reset und Calculate.
-
+Für die Berechnung des eigenen BM – Indices wird die Eingabe des Geburtsdatum, des eigenen Gewichts und der Höhe benötigt.
 ![](pictures/BMI/BMI%20-%20unausgefuellt.png)
 
 ## Eingabe Geburtsdatum
-Im ersten Feld Wo steht Birthdate sollte man sein Geburtsdatum eingeben. 
+
 
 ![](pictures/BMI/BMI%20-%20Monat%20und%20Jahr%20auswaehlbar.png)
 ![](pictures/BMI/BMI%20-%20Kalendertag%20auswaehlen.png)
@@ -17,33 +15,31 @@ Im ersten Feld Wo steht Birthdate sollte man sein Geburtsdatum eingeben.
 
 Im Zweitem Feld (Weight) muss man sein Gewicht eingeben. Und im dritten Feld (Height) soll man seine Größe eingeben.
 
- Zum Abschluss drückt man auf Calculate um herauszufinden ob das Gewicht normal für das alter und Größe ist oder ob man übergewichtig ist.
+Zum Abschluss drückt man auf Calculate, um den eigenen Body Maß Index herauszufinden.
 
 ## Auswertungen
-Für die Auswertung erscheint unten eine Snackbar, die das Ergebnis anzeigt.
-Mann kann den blauen Bereich dann schließen, indem man auf Close drückt.
+Für die Auswertung erscheint unten Eine blaue Snackbar, die das Ergebnis anzeigt.
+Die Snackbar kann geschlossen werden, indem der Close-Button betätigt wird.
 
 ### User zu jung
 
-Wenn der User zu jung ist, Berechnet der BMI-Calculate die werte nicht und es erscheint im blauen Feld unten, das der User zu jung ist.
+Wenn der User zu jung ist, berechnet der BMI-Rechner die Werte nicht und es erscheint im blauen Feld unten, dass der User zu jung ist.
 
 ![](pictures/BMI/BMI%20-%20User%20too%20young.png)
 
-Ist das alter volljährig ist, dann rechnet das BMI-Calculator die werte aus und unten im blauem Feld erscheint die Lösung ob das Gewicht normal,zu dünn, oder ob man übergewichtig ist.
+Wenn festgestellt wird, dass der eingegeben Geburtstag einer volljährigen Person entspricht, dann rechnet der BMI-Rechner die Werte aus. Und unten im blauem Feld erscheint der dazugehörige Body Maß Index.
 
 ### User mit Normalgewicht
-Wenn man normal Gewicht hat, sagt das im blauen Bereich das man normal Gewicht hat.
 ![](pictures/BMI/BMI%20-%20User%20mit%20normalgewicht.png)
 
 ### User zu dick
-Wenn man übergewichtig ist, kommt unten so ein blauer Bereich der sagt das man übergewichtig ist.
 ![](pictures/BMI/BMI%20-%20User%20zu%20dick.png)
 
 ### User zu dünn
 ![](pictures/BMI/BMI%20-%20User%20zu%20duenn.png)
 
 ## Reset
-Man kann die werte wieder Zurücksetzen, dazu müsste man auf Reset drücken.
+Man kann die Werte wieder zurücksetzen, dazu müsste man auf Reset drücken.
 
 # Books
 # Reading bible
